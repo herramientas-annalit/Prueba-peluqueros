@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peluquería Glamour | Reserva tu cita</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Cal.com embed script -->
+  <script src="https://app.cal.com/embed/embed.js"></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-icon">✂️</span>
+        <span class="brand-name">Glamour Studio</span>
+      </div>
+      <nav class="nav">
+        <a href="#servicios">Servicios</a>
+        <a href="#reserva">Reservar</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="hero-badge">Reserva online</span>
+        <h1>Tu corte,<br /><em>cuando quieras.</em></h1>
+        <p>Reserva tu cita en segundos. Sin llamadas, sin esperas. Elige tu servicio y el horario que más te venga bien.</p>
+        <a href="#reserva" class="btn btn-primary">Reservar ahora</a>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-inner">
+          <div class="availability-badge">🟢 Disponible hoy</div>
+          <p class="hero-card-title">Horario de atención</p>
+          <div class="schedule-preview">
+            <div class="schedule-row">
+              <span>Mañana</span>
+              <span>09:00 – 13:30</span>
+            </div>
+            <div class="schedule-divider"></div>
+            <div class="schedule-row">
+              <span>Tarde</span>
+              <span>16:30 – 20:00</span>
+            </div>
+            <div class="schedule-divider"></div>
+            <div class="schedule-row">
+              <span>Lunes a Viernes</span>
+              <span>✓</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS SHOWCASE -->
+  <section class="section" id="servicios">
+    <div class="container">
+      <h2 class="section-title">Nuestros servicios</h2>
+      <p class="section-subtitle">Citas de 30 minutos · Reserva al instante</p>
+      <div class="services-grid">
+
+        <div class="service-card" onclick="openCal('pelado')">
+          <div class="service-icon">✂️</div>
+          <div class="service-name">Corte</div>
+          <div class="service-duration">⏱ 30 min</div>
+          <div class="service-price">15 €</div>
+          <div class="service-cta">Reservar →</div>
+        </div>
+
+        <div class="service-card" onclick="openCal('barba')">
+          <div class="service-icon">🪒</div>
+          <div class="service-name">Barba</div>
+          <div class="service-duration">⏱ 30 min</div>
+          <div class="service-price">10 €</div>
+          <div class="service-cta">Reservar →</div>
+        </div>
+
+        <div class="service-card service-card-combo" onclick="openCal('pelado-barba')">
+          <div class="service-badge">Combo</div>
+          <div class="service-icon">✂️🪒</div>
+          <div class="service-name">Corte + Barba</div>
+          <div class="service-duration">⏱ 30 min</div>
+          <div class="service-price">22 €</div>
+          <div class="service-cta">Reservar →</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVA SECTION -->
+  <section class="section section-alt" id="reserva">
+    <div class="container">
+      <h2 class="section-title">Reserva tu cita</h2>
+      <p class="section-subtitle">Elige el servicio y selecciona tu hora</p>
+
+      <div class="booking-steps">
+        <div class="booking-step-card" onclick="openCal('pelado')">
+          <div class="bsc-icon">✂️</div>
+          <div class="bsc-info">
+            <div class="bsc-name">Corte</div>
+            <div class="bsc-detail">30 min · 15 €</div>
+          </div>
+          <button class="btn btn-primary bsc-btn">Elegir hora</button>
+        </div>
+
+        <div class="booking-step-card" onclick="openCal('barba')">
+          <div class="bsc-icon">🪒</div>
+          <div class="bsc-info">
+            <div class="bsc-name">Barba</div>
+            <div class="bsc-detail">30 min · 10 €</div>
+          </div>
+          <button class="btn btn-primary bsc-btn">Elegir hora</button>
+        </div>
+
+        <div class="booking-step-card" onclick="openCal('pelado-barba')">
+          <div class="bsc-icon">✂️🪒</div>
+          <div class="bsc-info">
+            <div class="bsc-name">Corte + Barba</div>
+            <div class="bsc-detail">30 min · 22 €</div>
+          </div>
+          <button class="btn btn-primary bsc-btn">Elegir hora</button>
+        </div>
+      </div>
+
+      <p class="booking-note">Al hacer clic se abrirá el calendario con la disponibilidad real. Recibirás la confirmación por email.</p>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section class="section" id="testimonios">
+    <div class="container">
+      <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p>"Muy fácil reservar desde el móvil. En dos minutos tenía mi cita confirmada."</p>
+          <div class="testimonial-author">— Martín G.</div>
+        </div>
+        <div class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p>"Me encanta ver los horarios disponibles al momento y elegir el que mejor me va."</p>
+          <div class="testimonial-author">— Pablo R.</div>
+        </div>
+        <div class="testimonial">
+          <div class="stars">★★★★★</div>
+          <p>"El recordatorio automático es genial, nunca se me olvida la cita."</p>
+          <div class="testimonial-author">— Lucas K.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contacto">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand">
+          <span class="brand-icon">✂️</span>
+          <span class="brand-name">Glamour Studio</span>
+        </div>
+        <p class="footer-tagline">Tu corte, cuando quieras.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Contacto</h4>
+        <a href="tel:+34600000000">📞 +34 600 000 000</a>
+        <a href="https://wa.me/34600000000">💬 WhatsApp</a>
+        <a href="mailto:hola@glamourstudio.com">✉️ hola@glamourstudio.com</a>
+      </div>
+      <div class="footer-links">
+        <h4>Horarios</h4>
+        <p>Lun – Vie: 9:00 – 13:30</p>
+        <p>Lun – Vie: 16:30 – 20:00</p>
+        <p>Sáb y Dom: cerrado</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Glamour Studio · Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
